@@ -1,0 +1,21 @@
+{
+  "compilerOptions": {
+    /* --- Optimización para Node 24 --- */
+    "target": "ES2023",               /* Node 24 soporta esto nativo (array grouping, hashbangs, etc). No bajes a ES2016. */
+    "module": "NodeNext",             /* El estándar actual. Permite Top-Level Await y mejor gestión de paquetes. */
+    "moduleResolution": "NodeNext",
+
+    /* --- Rutas y Construcción --- */
+    "rootDir": "./src",
+    "outDir": "./dist",
+    "removeComments": true,           /* Limpia el código final */
+
+    /* --- Interoperabilidad y Rigor --- */
+    "esModuleInterop": true,          /* Vital para Express y Mongoose (que usan exportaciones CommonJS/ESM híbridas) */
+    "forceConsistentCasingInFileNames": true,
+    "strict": true,                   /* Mantenlo estricto, Express 5 y Mongoose 9 tienen tipos muy precisos ahora */
+    "skipLibCheck": true              /* Ahorra tiempo ignorando chequeos profundos en node_modules */
+  },
+  "include": ["src/**/*"],
+  "exclude": ["node_modules"]
+}

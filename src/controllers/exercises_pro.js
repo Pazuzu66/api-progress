@@ -1,5 +1,5 @@
 const { request, response } = require("express");
-const { Exercises_pros } = require("../models/");
+const { Exercises_pros } = require("../models");
 
 const getExercises_Pro = async (req = request, res = response) => {
   try {
